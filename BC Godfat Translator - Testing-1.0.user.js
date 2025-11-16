@@ -280,7 +280,7 @@
         "幸せを願った少年ソウマ": "Benevolent Souma",
         //Crash Fever (shut down)
         "メビウス": "Mobius",
-        //UberRare(auto)
+        //-----Normal_UberRare(auto)-----//
         "獅子番長ラクレス":"830_*new",
         "樹の精霊コモリ":"Komori",
         "韋駄天スカンダ":"Victorious Skanda",
@@ -427,7 +427,6 @@
         "黒ちびネコヴァルキリー":"Li'l Valkyrie Dark",
         "エージェント・スタール":"Agent Staal",
         "こねこ":"Koneko",
-        //Collab Uber
         //LegendRare(auto)
         "宵のイザナミ": "Izanami of Dusk",
         "暁のイザナギ": "Daybreaker Izanagi",
